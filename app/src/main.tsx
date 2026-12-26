@@ -14,7 +14,7 @@ import { PlacePage } from './Place'
 import { VisitPage } from './Visit'
 import { Definicoes, HomePick, Nos, PersonForm, Repor } from './Nos'
 import { monthColor } from './data'
-import { Placa, Stork, Toasts } from './ui'
+import { Ico, Stork, Toasts } from './ui'
 
 const TABS: [Tab, string][] = [['estrada', 'Estrada'], ['mapa', 'Mapa'], ['colecao', 'Coleção'], ['ano', 'O ano']]
 function Bar() {
@@ -27,7 +27,9 @@ const Pg = ({ p }: { p: Page }) => p.t === 'place' ? <PlacePage id={p.id} /> : p
 
 const ios = /iPhone|iPad/.test(navigator.userAgent), standalone = matchMedia('(display-mode:standalone)').matches || (navigator as any).standalone
 function Instalar({ on }: { on: () => void }) {
-  return <div class="porta"><Stork s={96} /><h1>Papa-Léguas</h1><Placa k="h"><strong>Antes de arrancar</strong><span>Põe a app no ecrã principal</span></Placa><ol><li>Toca em Partilhar, o quadrado com a seta, na barra do Safari.</li><li>Escolhe “Adicionar ao ecrã principal”.</li><li>Abre a partir do ícone da cegonha.</li></ol><p>É importante: o que guardares aqui no Safari não passa para a app instalada, e o Safari pode apagá-lo.</p><button class="bt" onClick={on}>Só quero espreitar</button></div>
+  return <div class="porta"><Stork s={72} /><h1>Papa-Léguas</h1><p>Para instalar, usa o menu do Safari. Esta página não o consegue fazer por ti.</p>
+    <ol class="passos"><li>Toca em <Ico n="partilha" s={22} /> <b>Partilhar</b>, na barra do Safari. Se não o vires, toca primeiro em <b>•••</b>.</li><li>Desce na lista e escolhe <b>Adicionar ao ecrã principal</b>. Pode estar dentro de <b>Ver mais</b>.</li><li>Toca em <b>Adicionar</b> e abre a app pelo ícone da cegonha.</li></ol>
+    <p class="mini">Não aparece? Abre este endereço no Safari, e não dentro de outra app como o WhatsApp ou o Instagram.</p><p class="mini">O que guardares aqui no browser não passa para a app instalada.</p><button class="bt" onClick={on}>Só quero espreitar</button></div>
 }
 function Arranque() {
   const [f, setF] = useState(false), me = people.value.find(p => p.me)
