@@ -1,0 +1,355 @@
+# nome | localidade | tipos | nivel (M2, M1, BIB, vazio)
+Vila Joya|Albufeira|fine,mar|M2
+Il Gallo d'Oro|Funchal|fine|M2
+Casa de Chá da Boa Nova|Matosinhos|fine,mar,vista|M2
+Henrique Sá Pessoa|Lisboa|fine|M2
+Belcanto|Lisboa|fine|M2
+Fifty Seconds|Lisboa|fine,vista|M2
+Ocean|Lagoa|fine,mar|M2
+Antiqvvm|Porto|fine,vista|M2
+The Yeatman|Vila Nova de Gaia|fine,vista|M2
+Gusto by Heinz Beck|Loulé|fine,italiano|M1
+Largo do Paço|Amarante|fine|M1
+Palatial|Braga|fine|M1
+G Pousada|Bragança|fine,transmontano|M1
+Fortaleza do Guincho|Cascais|fine,mar,vista|M1
+Kappo|Cascais|fine,japones|M1
+A Cozinha do Paço|Évora|fine,alentejano|M1
+Alameda|Faro|fine|M1
+Desarma|Funchal|fine|M1
+William|Funchal|fine|M1
+A Cozinha|Guimarães|fine|M1
+Bon Bon|Lagoa|fine|M1
+2Monkeys|Lisboa|fine|M1
+CURA|Lisboa|fine|M1
+Encanto|Lisboa|fine,vegetariano|M1
+EPUR|Lisboa|fine|M1
+Feitoria|Lisboa|fine|M1
+Grenache|Lisboa|fine|M1
+Kabuki Lisboa|Lisboa|fine,japones|M1
+Kanazawa|Lisboa|fine,japones|M1
+Loco|Lisboa|fine|M1
+Marlene|Lisboa|fine|M1
+SÁLA de João Sá|Lisboa|fine|M1
+YŌSO|Lisboa|fine,japones|M1
+MAPA|Montemor-o-Novo|fine,alentejano|M1
+Mesa de Lemos|Viseu|fine,vinho|M1
+Schistó|Peso da Régua|fine,vinho|M1
+Vista|Portimão|fine,mar,vista|M1
+Blind|Porto|fine|M1
+dop|Porto|fine|M1
+Éon|Porto|fine|M1
+Euskalduna Studio|Porto|fine|M1
+Gastro by Elemento|Porto|fine|M1
+In Diferente|Porto|fine|M1
+Pedro Lemos|Porto|fine|M1
+Le Monument|Porto|fine|M1
+Vila Foz|Porto|fine,mar|M1
+Herdade do Esporão|Reguengos de Monsaraz|fine,alentejano,vinho|M1
+Ó Balcão|Santarém|fine,petiscos|M1
+Lab by Sergi Arola|Sintra|fine|M1
+Midori|Sintra|fine,japones|M1
+A Ver Tavira|Tavira|fine,vista|M1
+Oculto|Vila do Conde|fine|M1
+Vinha|Vila Nova de Gaia|fine|M1
+Mesa15|Leiria||BIB
+Taberna Sakra|Vila Franca de Xira|petiscos|BIB
+Cervejaria Ramiro|Lisboa|marisqueira,cervejaria,classico|
+Gambrinus|Lisboa|cervejaria,classico|
+Solar dos Presuntos|Lisboa|classico|
+Pinóquio|Lisboa|marisqueira,cervejaria|
+Nunes Real Marisqueira|Lisboa|marisqueira|
+Marisqueira Azul|Lisboa|marisqueira|
+Monte Mar|Lisboa|mar,vista|
+Sea Me|Lisboa|marisqueira,mar|
+Cervejaria Trindade|Lisboa|cervejaria,classico|
+Cervejaria Portugália|Lisboa|cervejaria,classico|
+O Velho Eurico|Lisboa|tasca,petiscos|
+Zé da Mouraria|Lisboa|tasca|
+Taberna da Rua das Flores|Lisboa|tasca,petiscos|
+A Provinciana|Lisboa|tasca|
+Verde Minho|Lisboa|tasca|
+Zé Pinto|Lisboa|tasca|
+Vida de Tasca|Lisboa|tasca|
+Penalva da Graça|Lisboa|tasca,mar|
+Dom Feijão|Lisboa|grelhados|
+Adega do Solar Minhoto|Lisboa|tasca|
+Adega das Gravatas|Lisboa|tasca,grelhados|
+Imperial de Campo de Ourique|Lisboa|tasca|
+Taberna Sal Grosso|Lisboa|tasca,petiscos|
+Os Bons Malandros|Lisboa|petiscos|
+Tasca da Esquina|Lisboa|petiscos|
+Cervejaria da Esquina|Lisboa|cervejaria,marisqueira|
+Pigmeu|Lisboa|petiscos|
+Prado|Lisboa|autor|
+Canalha|Lisboa|autor|
+Taberna Albricoque|Lisboa|algarvio,petiscos|
+A Casa do Bacalhau|Lisboa|bacalhau|
+Laurentina|Lisboa|bacalhau,classico|
+João do Grão|Lisboa|bacalhau,classico|
+Café de São Bento|Lisboa|classico,carne|
+Sala de Corte|Lisboa|carne|
+Pap'Açorda|Lisboa|classico|
+Bairro do Avillez|Lisboa|petiscos|
+JNcQUOI Avenida|Lisboa|classico|
+Tavares|Lisboa|classico|
+Martinho da Arcada|Lisboa|classico,cafe|
+A Brasileira|Lisboa|classico,cafe|
+Café Nicola|Lisboa|classico,cafe|
+Bonjardim|Lisboa|frango|
+Casa da Índia|Lisboa|tasca,frango|
+O Trevo|Lisboa|bifana,tasca|
+As Bifanas do Afonso|Lisboa|bifana|
+Ponto Final|Almada|mar,vista|
+Atira-te ao Rio|Almada|vista|
+Cabrinha|Almada|marisqueira|
+Clube de Fado|Lisboa|fado|
+Mesa de Frades|Lisboa|fado|
+O Faia|Lisboa|fado|
+Casa do Alentejo|Lisboa|alentejano,classico|
+Último Porto|Lisboa|mar,grelhados|
+D'Bacalhau|Lisboa|bacalhau|
+Go Juu|Lisboa|japones|
+ZeroZero|Lisboa|italiano|
+Libertà|Lisboa|italiano|
+Il Matriciano|Lisboa|italiano|
+O Relento|Oeiras|marisqueira|
+Eduardo das Conquilhas|Cascais|marisqueira,tasca|
+Mar do Inferno|Cascais|marisqueira,vista|
+Furnas do Guincho|Cascais|mar,vista|
+O Pescador|Cascais|mar|
+Azenhas do Mar|Sintra|mar,vista|
+Tascantiga|Sintra|petiscos,tasca|
+Incomum|Sintra|autor|
+Adraga|Sintra|mar,vista|
+Viveiros do Atlântico|Mafra|marisqueira|
+César|Mafra|marisqueira|
+Mar à Vista|Mafra|marisqueira|
+O Rodinhas|Sesimbra|marisqueira|
+Ribamar|Sesimbra|mar|
+Tasca do Domingos|Sesimbra|tasca|
+Casa Santiago|Setúbal|choco,tasca|
+O Rei do Choco Frito|Setúbal|choco|
+O Batareo|Setúbal|mar|
+Dona Isilda|Palmela|tasca|
+Dona Bia|Alcácer do Sal|mar|
+Dona Bia|Grândola|mar|
+Sal|Grândola|mar,vista|
+Cais da Estação|Sines|marisqueira|
+A Azenha do Mar|Odemira|marisqueira,vista|
+O Josué|Odemira|marisqueira|
+O Sacas|Odemira|marisqueira|
+Tasca do Celso|Odemira|tasca,alentejano|
+Fialho|Évora|alentejano,classico|
+Botequim da Mouraria|Évora|alentejano,tasca,aconchegante|
+Dom Joaquim|Évora|alentejano|
+Tasquinha do Oliveira|Évora|alentejano,tasca,aconchegante|
+O Combinado|Évora|alentejano|
+Café Arcada|Évora|classico,cafe|
+Taberna Típica Quarta-Feira|Évora|alentejano,tasca|
+Cartuxa|Évora|alentejano,vinho|
+Sem-Fim|Reguengos de Monsaraz|alentejano,vista|
+Tombalobos|Portalegre|alentejano|
+Mercearia Gadanha|Estremoz|alentejano|
+Gadanha|Estremoz|alentejano|
+A Cadeia Quinhentista|Estremoz|alentejano|
+Alecrim|Estremoz|alentejano|
+Taberna do Adro|Elvas|alentejano,tasca|
+Pompílio|Elvas|alentejano|
+O Alpendre|Arraiolos|alentejano|
+A Pipa|Beja|alentejano|
+Dom Dinis|Beja|alentejano|
+Molhó Bico|Serpa|alentejano,tasca|
+Casa Piriquita|Sintra|cafe,classico|
+O Rui|Silves|marisqueira|
+Marisqueira Rui|Silves|marisqueira|
+O Jacinto|Loulé|marisqueira|
+Tasquinha do Manel|Loulé|tasca|
+Cesteiro|Loulé|marisqueira|
+Bica Velha|Loulé|algarvio|
+Casa da Igreja|Vila Real de Santo António|marisqueira|
+Noélia e Jerónimo|Tavira|algarvio,mar|
+Noélia|Tavira|algarvio,mar|
+O Costa|Vila Real de Santo António|mar,vista|
+Ribeira do Poço|Vila do Bispo|marisqueira|
+Vila Velha|Vila do Bispo|algarvio|
+Gigi|Loulé|mar,vista|
+Dona Barca|Portimão|mar,grelhados|
+A Lota|Portimão|mar|
+F Restaurante|Portimão|mar,vista|
+Ramires|Albufeira|frango,classico|
+O Teodósio|Albufeira|frango|
+Veneza|Albufeira|algarvio,vinho|
+Pequeno Mundo|Loulé|aconchegante|
+Dos Artistas|Lagos|autor|
+Casinha do Petisco|Lagos|petiscos,tasca|
+O Camilo|Lagos|mar,vista|
+Tasca da Lota|Lagos|tasca,mar|
+A Forja|Lagos|tasca,mar|
+Tertúlia Algarvia|Faro|algarvio|
+Vai e Volta|Olhão|mar,grelhados|
+Vila Adentro|Faro|algarvio|
+Café Santiago|Porto|francesinha,classico|
+Bufete Fase|Porto|francesinha|
+Brasão|Porto|francesinha,cervejaria|
+Lado B|Porto|francesinha|
+Cervejaria Gazela|Porto|cachorrinho,cervejaria,classico|
+Gazela|Porto|cachorrinho,cervejaria,classico|
+Conga|Porto|bifana,classico|
+Casa Guedes|Porto|sandes,tasca|
+O Buraco|Porto|tasca|
+O Rápido|Porto|tasca|
+Adega São Nicolau|Porto|tasca,aconchegante|
+Taberna dos Mercadores|Porto|tasca,mar,aconchegante|
+Taberna Santo António|Porto|tasca|
+Tapabento|Porto|petiscos|
+Cantinho do Avillez|Porto|autor|
+Cantinho do Avillez|Lisboa|autor|
+Casa Nanda|Porto|tasca|
+O Gaveto|Matosinhos|marisqueira,classico|
+Toupeirinho|Matosinhos|marisqueira|
+Esplanada Marisqueira A Antiga|Matosinhos|marisqueira|
+Marisqueira dos Pobres|Matosinhos|marisqueira|
+A Marisqueira de Matosinhos|Matosinhos|marisqueira|
+Os Lusíadas|Matosinhos|marisqueira|
+Salta o Muro|Matosinhos|tasca,mar|
+Tito 2|Matosinhos|mar,grelhados|
+O Valentim|Matosinhos|mar,grelhados|
+Dom Peixe|Matosinhos|mar,grelhados|
+Casa Serrão|Matosinhos|mar,grelhados|
+Terreiro|Porto|mar|
+Ostras & Coisas|Porto|marisqueira|
+Marisqueira do Porto|Porto|marisqueira|
+Escama|Porto|marisqueira|
+Majestic Café|Porto|classico,cafe|
+Café Guarany|Porto|classico,cafe|
+Abadia do Porto|Porto|classico|
+Líder|Porto|classico|
+Rogério do Redondo|Porto|classico|
+Cozinha dos Lóios|Porto|petiscos|
+Mercearia das Flores|Porto|petiscos|
+Tascö|Porto|petiscos|
+Flor dos Congregados|Porto|sandes,tasca,aconchegante|
+A Regaleira|Porto|francesinha,classico|
+Yuko|Porto|francesinha|
+Alicantina|Porto|francesinha|
+Proua|Vila Nova de Gaia|marisqueira|
+Zizi|Vila Nova de Gaia|marisqueira|
+Barão Fladgate|Vila Nova de Gaia|vinho,vista|
+Vinum|Vila Nova de Gaia|vinho,vista|
+Caximar|Vila do Conde|marisqueira,vista|
+Praia Mar|Vila do Conde|marisqueira|
+Marinheiro|Póvoa de Varzim|marisqueira|
+A Cabana|Esposende|marisqueira|
+Camelo|Viana do Castelo|minhoto|
+Camelo da Apúlia|Esposende|minhoto|
+Tasquinha da Linda|Viana do Castelo|mar|
+O Laranjeira|Viana do Castelo|minhoto|
+Café Marisqueira Valadares|Caminha|marisqueira|
+Solar do Pescado|Caminha|mar|
+O Abocanhado|Terras de Bouro|minhoto,vista|
+Bem-Me-Quer|Braga|minhoto|
+Arcoense|Braga|minhoto,classico|
+Inácio|Braga|minhoto,classico|
+Félix Taberna|Braga|petiscos|
+Taberna do Félix|Braga|petiscos,tasca|
+A Brasileira|Braga|classico,cafe|
+Histórico by Papaboa|Guimarães|minhoto|
+Solar do Arco|Guimarães|minhoto|
+Adega dos Caquinhos|Guimarães|tasca|
+Bagoeira|Barcelos|minhoto,classico|
+Pedra Furada|Barcelos|minhoto|
+Fátima Amorim|Amares|minhoto|
+Pena|Vila Real|transmontano|
+Cais da Villa|Vila Real|transmontano|
+Terra de Montanha|Vila Real|transmontano,aconchegante|
+Flor de Sal|Mirandela|transmontano|
+Maria Rita|Mirandela|transmontano|
+O Abel|Bragança|transmontano,carne|
+Solar Bragançano|Bragança|transmontano,classico|
+Adega Cachoeira|Chaves|transmontano|
+Carvalho|Chaves|transmontano|
+A Lareira|Mogadouro|transmontano,carne|
+A Balbina|Miranda do Douro|transmontano|
+DOC|Armamar|autor,vinho,vista|
+Castas e Pratos|Peso da Régua|autor,vinho|
+Cacho d'Oiro|Peso da Régua|tasca|
+Toca da Raposa|São João da Pesqueira|tasca|
+Zé Bota|Porto|tasca|
+O Cortiço|Viseu|beirao,classico|
+Muralha da Sé|Viseu|beirao|
+Santa Luzia|Viseu|beirao|
+Três Pipos|Tondela|beirao|
+O Albertino|Gouveia|beirao|
+O Alambique de Ouro|Fundão|beirao|
+Solar dos Caetanos|Guarda|beirao|
+Belo Horizonte|Guarda|beirao|
+Varanda da Estrela|Covilhã|beirao,vista|
+Pedro dos Leitões|Mealhada|leitao,classico|
+Rei dos Leitões|Mealhada|leitao,classico|
+Nova Casa dos Leitões|Anadia|leitao|
+Virgílio dos Leitões|Mealhada|leitao|
+Meta dos Leitões|Mealhada|leitao|
+Mugasa|Anadia|leitao|
+Casa Vidal|Águeda|leitao|
+Marinhas|Aveiro|tasca,mar|
+O Bairro|Aveiro|autor|
+Salpoente|Aveiro|bacalhau|
+Maré Cheia|Aveiro|marisqueira|
+A Peixaria|Aveiro|mar|
+Dóri|Ílhavo|marisqueira,vista|
+Zé Manel dos Ossos|Coimbra|tasca,aconchegante,classico|
+Zé Neto|Coimbra|tasca|
+Solar do Bacalhau|Coimbra|bacalhau|
+O Trovador|Coimbra|classico,fado|
+Café Santa Cruz|Coimbra|classico,cafe|
+Napolitano|Coimbra|cervejaria|
+O Palco|Coimbra|autor|
+Rosa Amélia|Figueira da Foz|marisqueira|
+Tia Alice|Ourém|classico,aconchegante|
+Casinha Velha|Leiria|classico|
+A Tasquinha|Nazaré|tasca,mar|
+Taberna d'Adélia|Nazaré|mar|
+Aki d'El Mar|Nazaré|marisqueira|
+A Celeste|Nazaré|mar,vista|
+Mirandum|Peniche|marisqueira|
+Tasca do Joel|Peniche|tasca,vinho|
+Nau dos Corvos|Peniche|mar,vista|
+O António Padeiro|Alcobaça|classico|
+A Casa|Alcobaça||
+Trindade|Alcobaça|classico|
+Alcaide|Óbidos|classico|
+A Taverna|Santarém|tasca|
+Taberna do Quinzena|Santarém|tasca,classico|
+O Forno|Almeirim|sopa|
+O Toucinho|Almeirim|sopa,classico|
+Taverna Antiqua|Tomar|aconchegante|
+Chico Elias|Tomar|classico|
+Calça Perra|Tomar|aconchegante|
+O Mirandês|Lisboa|transmontano,carne|
+Os Combatentes|Funchal|madeirense|
+Armazém do Sal|Funchal|autor|
+Kampo|Funchal|carne|
+Santo António|Câmara de Lobos|espetada,classico|
+Viola|Câmara de Lobos|espetada|
+As Vides|Câmara de Lobos|espetada,classico|
+Adega da Quinta|Câmara de Lobos|espetada,vista|
+Quinta do Furão|Santana|madeirense,vista|
+Cantinho da Serra|Santana|madeirense,aconchegante|
+Tony's|Povoação|acoriano|
+Tony's|Furnas|acoriano,cozido|
+Caldeiras & Vulcões|Povoação|acoriano|
+Cais 20|Ponta Delgada|mar,acoriano|
+A Tasca|Ponta Delgada|tasca,petiscos,acoriano|
+O Galego|Ponta Delgada|acoriano|
+Bar Caloura|Lagoa|mar,vista,acoriano|
+Restaurante da Associação Agrícola de São Miguel|Ribeira Grande|carne,acoriano|
+Associação Agrícola|Ribeira Grande|carne,acoriano|
+Ti Choa|Angra do Heroísmo|acoriano,tasca|
+Boca Negra|Angra do Heroísmo|acoriano|
+Beira Mar|Angra do Heroísmo|mar,acoriano|
+Caneta|Angra do Heroísmo|carne,acoriano|
+Genuíno|Horta|mar,vista,acoriano|
+Peter Café Sport|Horta|classico,cafe,acoriano|
+Ancoradouro|Madalena|mar,vista,acoriano|
+Cella Bar|Madalena|petiscos,vista,acoriano|
